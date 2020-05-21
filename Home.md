@@ -41,7 +41,7 @@ Currently, the following MyStrom Devices are implemented in this plugin:
 - MyStrom WiFi Switch EU (untested, should work with auto-discovery too)
 - MyStrom WiFi Lightbulb (tested, w/ auto-discovery)
 
-### Auto-discovery & Auto-configuration
+## Auto-discovery & Auto-configuration
 
 Auto-discovery on your local network will run for 10 minutes after you've started HomeBridge. Auto-configuration will check your DingZ every so often for changes in Names, Output settings etc. If you add new devices, just restart HomeBridge and they will _magically_ show up in your HomeKit.
 ## Usage
