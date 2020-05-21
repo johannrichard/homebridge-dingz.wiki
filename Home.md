@@ -41,6 +41,9 @@ Currently, the following MyStrom Devices are implemented in this plugin:
 - MyStrom WiFi Switch EU (untested, should work with auto-discovery too)
 - MyStrom WiFi Lightbulb (tested, w/ auto-discovery)
 
+### Auto-discovery & Auto-configuration
+
+Auto-discovery on your local network will run for 10 minutes after you've started HomeBridge. Auto-configuration will check your DingZ every so often for changes in Names, Output settings etc. If you add new devices, just restart HomeBridge and they will _magically_ show up in your HomeKit.
 ## Usage
 
 Easy: Install and configure the plugin via [Config UI X](https://www.npmjs.com/package/homebridge-config-ui-x). This is the recommended and supported way as it ensures your config has the correct syntax. 
@@ -84,3 +87,11 @@ If your Dingz Devices reside on a separate subnet than your Homebridge installat
     }
   ]
 ```
+
+## Rationale
+
+__Q__: myStrom devices and Dingz (eventually) support HomeKit directly, so why should I use that plugin?
+
+__A__: There are a number of scenarios where using HomeBridge and this plugin with your Smart Home devices might be advisable. For example, you might want to put all IoT devices on a separate VLAN, both securing them and your other devices in case of security issues. With HomeKit alone, this quickly becomes a multicast nightmare -- with this plugin, you simply make the smart devices accessible for your HomeBridge device. You could for example isolate all IoT Devices in their VLAN from each other and only allow trusted devices from other subnets to access the Dingz and myStrom REST API.
+
+And wit auto-discovery integrated in any running Homebridge installation, the setup of new DingZ and MyStrom is dead easy: Connect them to your WiFi and let the plugin figure out anything.
