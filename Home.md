@@ -23,7 +23,9 @@ Not (yet) implemented:
 - Motion sensor webhook (push mode instead of polling)
 
 ### Dimmers and Blinds
-DingZ supports different output modes, set with a DIP switch. The plugin supports all possible configurations. If you change this configuration of your DingZ, then the Accessory must be initialised again to pick-up these settings correctly. Either remove and re-add the plugin and the config in Homebridge or reinitialise the Accessory cache in Homebridge. The former will remove all devices added via the plugin only (incl. myStrom). The latter will also remove/reinitialise all other devices configured with any other plugin, and you will have to reconfigure all Accessories, Automations and Scenes in HomeKit again -- so be careful when using this option. 
+DingZ supports different output modes, set with a DIP switch. The plugin supports all possible configurations. If you change this configuration of your DingZ, then the Accessory must be initialised again to pick-up these settings correctly. If you use the Config UI X (highly recommended) plugin, you can simply remove the cached DingzZ accessories via the 'Homebridge Settings' menu. This will only break the accessories and automations related to the accessories you clear but will leave the remaining accessories intact.
+
+Otherwise, either remove and re-add the plugin and the config in Homebridge or completely reinitialise the Accessory cache in Homebridge. The former will remove all devices added via the plugin only (incl. myStrom). The latter will also remove/reinitialise all other devices configured with any other plugin, and you will have to reconfigure all Accessories, Automations and Scenes in HomeKit again -- so be careful when using this option. 
 
 ### Dimmer and Non-dimmable lights
 DingZ outputs support dimmable and non-dimmable outputs alike with a user-configurable setting. The HomeKit accessories added with this plugin will follow this setting, even if you change it after you've added it to HomeKit. Non-dimmable outputs will be displayed as simple switchable lights whereas dimmed outputs will have a brightness setting. 
