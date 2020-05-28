@@ -18,7 +18,7 @@ The following Dingz services are implemented:
 
 Not (yet) implemented:
 
-- Buttons (StatefulProgrammableSwitch)
+- [Buttons](Dingz Buttons (Or: where is my flip-switch?)) (StatelessProgrammableSwitch)
 - Thermostat (Temperature)
 - Motion sensor webhook (push mode instead of polling)
 
