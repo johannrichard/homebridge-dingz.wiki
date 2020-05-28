@@ -15,11 +15,11 @@ Besides the Button Event property which will be exposed in Home as Push Buttons,
 ### Flip-Switch Automation
 By creating two automations (for "ON" and "OFF") and assignin these to the accessories / scenes you want to toggle, you can then implement a "flip-switch" behaviour, despite HomeKit itself not exposing these:
 
-[[images/DingZ Flip-switch ON.png|alt=DingZ Output States]]
+[[images/DingZ Flip-switch ON.png|alt=DingZ ON Automation]]
 *Flip-switch "ON"*
 
-[[images/DingZ Flip-switch OFF.png|alt=DingZ Output States]]
+[[images/DingZ Flip-switch OFF.png|alt=DingZ OFF Automation]]
 *Flip-switch "ON"*
 
-[[images/DingZ Switch Automation.png|alt=DingZ Output States]]
+[[images/DingZ Switch Automation.png|alt=DingZ Automation]]
 *ON/OFF Automations*
