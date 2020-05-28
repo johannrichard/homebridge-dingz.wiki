@@ -23,6 +23,6 @@ By creating two automations (for "ON" and "OFF") and assignin these to the acces
 
 *Flip-switch "ON"*
 
-[[images/DingZ Switch Automation.png|alt=DingZ Automation]]
+[[images/DingZ Flip Switch Automation.png|alt=DingZ Automation]]
 
 *ON/OFF Automations*
