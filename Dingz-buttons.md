@@ -6,9 +6,9 @@ In order to make use of this feature, you need the latest nightly of the DingZ p
 
 ### DingZ Accessory Properties
 
-The following is a screenshot from the "Home Plus" App, other might look similar:
+The following is a screenshot from the "Home Plus" app, other apps might look similar:
 
-Besides the Button Event property which will be exposed in Home as Push Buttons, you see the "Output State" property which can either be `0` or `1`.
+Besides the Button Event properties which will be exposed in Home as Push Buttons, you see the "Output State" property which can either be `0` or `1`.
 
 [[images/DingZ Output States.png|alt=DingZ Output States]]
 
