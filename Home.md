@@ -14,11 +14,11 @@ The following Dingz services are implemented:
 - Room temperature (Temperature)
 - Front LED (LightBulb)
 - Light Sensor
-- Motion sensor status (polling only, only for Dingz+ models)
+- [Motion sensor status](Motion sensor)
+- [Buttons](Dingz-buttons) (StatelessProgrammableSwitch)
 
 Not (yet) implemented:
 
-- [Buttons](Dingz Buttons) (StatelessProgrammableSwitch)
 - Thermostat (Temperature)
 - Motion sensor webhook (push mode instead of polling)
 
