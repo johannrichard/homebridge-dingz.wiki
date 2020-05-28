@@ -15,6 +15,8 @@ The following Dingz services are implemented:
 - Front LED (LightBulb)
 - Light Sensor
 - [Motion sensor status](Motion-sensor)
+
+Unreleased:
 - [Buttons](Dingz-buttons) (StatelessProgrammableSwitch)
 
 Not (yet) implemented:
