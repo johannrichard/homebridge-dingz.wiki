@@ -4,5 +4,22 @@ Stateful Programmable Switches (i.e. "flip switches") are [not anymore exposed i
 
 In order to make use of this feature, you need to install one of the many third-party HomeKit apps and create automations based on the "ProgrammableSwitchOutputState". This will allow you, for example, to assign one automation to the "ON" (1) and one automation to the "OFF" (0) state which in turn can turn on or off whatever Lights, Fans, or other "switchable" accessories in HomeKit.
 
+### DingZ Accessory Properties
 
+The following is a screenshot from the "Home Plus" App, other might look similar:
 
+Besides the Button Event property which will be exposed in Home as Push Buttons, you see the "Output State" property which can either be `0` or `1`.
+
+[[images/DingZ Output States.png|alt=DingZ Output States]]
+
+### Flip-Switch Automation
+By creating two automations (for "ON" and "OFF") and assignin these to the accessories / scenes you want to toggle, you can then implement a "flip-switch" behaviour, despite HomeKit itself not exposing these:
+
+[[images/DingZ Flip-switch ON.png|alt=DingZ Output States]]
+*Flip-switch "ON"*
+
+[[images/DingZ Flip-switch OFF.png|alt=DingZ Output States]]
+*Flip-switch "ON"*
+
+[[images/DingZ Switch Automation.png|alt=DingZ Output States]]
+*ON/OFF Automations*

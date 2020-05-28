@@ -14,7 +14,7 @@ The following Dingz services are implemented:
 - Room temperature (Temperature)
 - Front LED (LightBulb)
 - Light Sensor
-- [Motion sensor status](Motion sensor)
+- [Motion sensor status](Motion-sensor)
 - [Buttons](Dingz-buttons) (StatelessProgrammableSwitch)
 
 Not (yet) implemented:
