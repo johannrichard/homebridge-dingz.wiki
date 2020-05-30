@@ -5,7 +5,7 @@ Besides the [DingZ buttons](Dingz-buttons), this plugin also supports the [myStr
 1. Open the myStrom App 
 2. If you have not already added your button, add it
 3. Navigate to the "Button" -> "Settings Menu"
-4. Under "Trigger URL" set it to `http://your-homebridge-server:18081/button`
+4. Under "Trigger URL" set it to `POST` to `http://your-homebridge-server:18081/button`
 
 [[images/myStromg-Button-Trigger-URL.jpg|myStrom WiFi Button Trigger URL]] 
 
