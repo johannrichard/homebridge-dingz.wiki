@@ -1,4 +1,4 @@
-## Dingz buttons:  where is my flip switch?
+# Dingz buttons:  where is my flip switch?
 
 Stateful Programmable Switches (i.e. "flip switches") are [not anymore exposed in HomeKit](https://github.com/homebridge/HAP-NodeJS/pull/460). However, the "ProgrammableSwitchOutputState" Characteristic added to a "StatelessProgrammableSwitch" (i.e. a push button), can be read out -- and used -- by third-party apps for HomeKit. This allows advanced users to create automations not only based on the button events, but also based on a state that's toggled with each (single) press of the button.
 
