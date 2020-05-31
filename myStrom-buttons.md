@@ -1,6 +1,6 @@
 # myStrom Buttons
 
-Besides the [DingZ buttons](Dingz-buttons), this plugin also supports the [myStrom WiFi Button](https://mystrom.ch/wifi-button/). However, in order to make it work, you have to manually set the callback URL in the [myStrom App]().
+Besides the [dingz buttons](dingz-buttons), this plugin also supports the [myStrom WiFi Button](https://mystrom.ch/wifi-button/). However, in order to make it work, you have to manually set the callback URL in the [myStrom App]().
 
 1. Open the myStrom App 
 2. If you have not already added your button, add it
