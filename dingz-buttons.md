@@ -10,19 +10,19 @@ The following is a screenshot from the "Home Plus" app, other apps might look si
 
 Besides the Button Event properties which will be exposed in Home as Push Buttons, you see the "Output State" property which can either be `0` or `1`.
 
-[[images/DingZ Output States.png|alt=dingz Output States]]
+[[images/dingz Output States.png|alt=dingz Output States]]
 
 ### Flip-Switch Automation
 By creating two automations (for "ON" and "OFF") and assignin these to the accessories / scenes you want to toggle, you can then implement a "flip-switch" behaviour, despite HomeKit itself not exposing these:
 
-[[images/DingZ Flip-switch ON.png|alt=dingz ON Automation]]
+[[images/dingz Flip-switch ON.png|alt=dingz ON Automation]]
 
 *Flip-switch "ON"*
 
-[[images/DingZ Flip-switch OFF.png|alt=dingz OFF Automation]]
+[[images/dingz Flip-switch OFF.png|alt=dingz OFF Automation]]
 
 *Flip-switch "ON"*
 
-[[images/DingZ Flip Switch Automation.png|alt=dingz Automation]]
+[[images/dingz Flip Switch Automation.png|alt=dingz Automation]]
 
 *ON/OFF Automations*

@@ -6,7 +6,7 @@ The dingz Plugin offers a number of settings that can be used to tailor it to yo
 
 The following paragraphs give more detail on each setting.
 
-[[images/Dingz-Plugin-Settings.png|dingz Plugin Settings]]
+[[images/dingz-Plugin-Settings.png|dingz Plugin Settings]]
 
 ## Motion-sensor polling
 Allows you to switch between *polling* the motion sensor from the dingz or telling the dingz to *push* the status of the motion sensor to your Homebridge. Both modes have their advantages and disadvantages, depending on your needs and expectations you might want to chose either one. Default is *poll*. See the [Motion sensor](Motion-sensor) page for more details.
