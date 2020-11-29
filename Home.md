@@ -18,7 +18,7 @@ The following dingz services are implemented:
 - Room temperature (Temperature)
 - Front LED (LightBulb)
 - Light Sensor
-- [Motion sensor status](Motion-sensor)
+- [Motion sensor status](Motion-sensor) (**POLLER MODE** is now deprecated, might be removed in the future)
 - [Buttons](dingz-buttons) (StatelessProgrammableSwitch), including a [*stealthy* flip-switch](dingz-buttons) mode 
 - Motion sensor webhook (push mode instead of polling)
 
