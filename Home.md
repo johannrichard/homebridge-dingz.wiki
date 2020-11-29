@@ -5,7 +5,7 @@ This plugin implements some (but not all) functions of [dingz](https://dingz.ch)
 The plugin attempts to
 
 - auto-discover devices, and to
-- auto-identify dingz settings and thus accessories by using device type, dip switch settings and input configuration
+- auto-identify dingz settings and thus accessories by using device type, dip switch settings and input configuration,
 
 The following dingz services are implemented:
 
@@ -34,9 +34,8 @@ dingz outputs support dimmable and non-dimmable outputs alike with a user-config
 dingz outputs can has a custom name assigned. The HomeKit accessories added with this plugin will follow this too. If you change the name in dingz (and haven't manually changed the name in HomeKit before), your device will be renamed in HomeKit, too. Beware that this is a one-way street: Changing the name in HomeKit won't change anything in your dingz.
 
 ## myStrom Devices
-My original [homebridge-myStrom](https://github.com/johannrichard/homebridge-myStrom) plugin was written a while ago. HomeKit, Homebridge and the JavaScript/TypeScript world have all come a long way since then. Since the [dingz](https://dingz.ch) devices share a similar approach to auto-dsicovery and API with [myStrom Devices](https://myStrom.ch), it is in fact quite simple to implement basic support for myStrom Devices. 
 
-Currently, the following myStrom Devices are implemented in this plugin:
+Currently, the following myStrom Devices are supported by this plugin:
 
 - myStrom WiFi Switch CH V1 (tested, must be manually added)
 - myStrom WiFi Switch CH V2 (tested, w/ auto-discovery)
@@ -48,6 +47,11 @@ Currently, the following myStrom Devices are implemented in this plugin:
 ## Auto-discovery & Auto-configuration
 
 Auto-discovery on your local network will run for 10 minutes after you've started HomeBridge. Auto-configuration will check your dingz every so often for changes in Names, Output settings etc. If you add new devices, just restart HomeBridge and they should _magically_ show up in your HomeKit.
+
+## Caveats
+
+There's a **breaking** change for blinds between the version `v1.x.x` and `v2.x.x` of the plugin. If you have a dingz with blinds (and only then), you must remove these dingz from HomeBridge and add them again (With the excellent [homebridge-config-ui-x](https://github.com/oznu/homebridge-config-ui-x) plugin/package, you can do this in a comfortable way from the UI: You can choose to remove individual cached accessories).
+ 
 ## Usage
 
 Easy: Install and configure the plugin via [Config UI X](https://www.npmjs.com/package/homebridge-config-ui-x). This is the recommended and supported way as it ensures your config has the correct syntax. 
