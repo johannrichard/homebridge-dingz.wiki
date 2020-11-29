@@ -1,5 +1,9 @@
 This plugin implements some (but not all) functions of [dingz](https://dingz.ch) Smart Home Devices. The plugin also supports (some) myStrom Devices as they share much of the same API definitions and concepts with dingz.
 
+## Caveats
+
+There's a **breaking** change for blinds between the version `v1.x.x` and `v2.x.x` of this plugin which unfortunately could not be avoided. If you have a dingz with blinds (and only then), you must remove these dingz from HomeBridge and add them again (With the excellent [homebridge-config-ui-x](https://github.com/oznu/homebridge-config-ui-x) plugin/package, you can do this in a comfortable way from the UI: You can choose to remove individual cached accessories).
+ 
 ## dingz Devices
 
 The plugin attempts to
@@ -48,10 +52,6 @@ Currently, the following myStrom Devices are supported by this plugin:
 
 Auto-discovery on your local network will run for 10 minutes after you've started HomeBridge. Auto-configuration will check your dingz every so often for changes in Names, Output settings etc. If you add new devices, just restart HomeBridge and they should _magically_ show up in your HomeKit.
 
-## Caveats
-
-There's a **breaking** change for blinds between the version `v1.x.x` and `v2.x.x` of the plugin. If you have a dingz with blinds (and only then), you must remove these dingz from HomeBridge and add them again (With the excellent [homebridge-config-ui-x](https://github.com/oznu/homebridge-config-ui-x) plugin/package, you can do this in a comfortable way from the UI: You can choose to remove individual cached accessories).
- 
 ## Usage
 
 Easy: Install and configure the plugin via [Config UI X](https://www.npmjs.com/package/homebridge-config-ui-x). This is the recommended and supported way as it ensures your config has the correct syntax. 
