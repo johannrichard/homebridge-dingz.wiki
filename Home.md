@@ -50,13 +50,13 @@ dingz outputs can has a custom name assigned. The HomeKit accessories added with
 
 ### Configuration changes (dingz only)
 
-Initially, the plugin attempts to create the dynamic accessories based on the dingz configuration. Keeping up with configuration changes once a dingz has been added to HomeKit has become increasingly challenging and error prone. New [features in the firmware]( https://github.com/johannrichard/homebridge-dingz/pull/114) and a mixed hardware and software-defined configuration (`DIP` switch and UI settings) can change **physical** properties of your dingz. 
+Initially, the plugin attempts to create the dynamic accessories based on the dingz configuration. Keeping up with configuration changes once a dingz has been added to HomeKit has become increasingly challenging and error prone. New [features in the firmware]( https://github.com/johannrichard/homebridge-dingz/pull/114) and a mixed hardware and software-defined configuration (`DIP` switch and UI settings) can change **physical** properties of your dingz.
 
-This applies to the following configurable properties: 
+This applies to the following configurable properties:
 
-- `DIP` switch changes (changing blinds to dimmers and vice-versa), 
-- `D1`/`I1` output/input setting,
-- `not_conected outputs (a software setting, see [#114](https://github.com/johannrichard/homebridge-dingz/pull/114),
+- `DIP` switch changes (changing blinds to dimmers and vice-versa),
+- `D1`/`I1` output/input setting, and
+- `not_connected` outputs (a software setting, see [#114](https://github.com/johannrichard/homebridge-dingz/pull/114),
 
 Changing these can lead to stale services (e.g. leftover lamps, leftover dimmers or blinds) if the configuration is somehow not tracked properly. Considering this, right now, the best way to deal with these configuration changes is therefore:
 
