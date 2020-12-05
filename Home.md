@@ -9,7 +9,7 @@ There's a **breaking** change for blinds between the version `v1.x.x` and `v2.x.
 The plugin attempts to
 
 - auto-discover devices, and to
-- auto-identify dingz settings and thus accessories by using device type, dip switch settings and input configuration,
+- auto-identify dingz settings and thus accessories by using device type, dip switch settings and input configuration
 
 The following dingz services are implemented:
 
@@ -18,13 +18,33 @@ The following dingz services are implemented:
 - Room temperature (Temperature)
 - Front LED (LightBulb)
 - Light Sensor
-- [Motion sensor status](Motion-sensor) (**POLLER MODE** is now deprecated, might be removed in the future)
+- [Motion sensor status](Motion-sensor) (By default in **PUSH** Mode. **POLLER** Mode is now deprecated, might be removed in the future)
 - [Buttons](dingz-buttons) (StatelessProgrammableSwitch), including a [*stealthy* flip-switch](dingz-buttons) mode 
-- Motion sensor webhook (push mode instead of polling)
 
 Not (yet) implemented:
 
 - Thermostat (Temperature)
+
+### Configuration changes (dingz only)
+
+Initially, the plugin attempts to create the dynamic accessories based on the dingz configuration. Keeping up with configuration changes once a dingz has been added to HomeKit has become increasingly challenging and error prone. New [features in the firmware]( https://github.com/johannrichard/homebridge-dingz/pull/114) and a mixed hardware and software-defined configuration (`DIP` switch and UI settings) can change **physical** properties of your dingz. 
+
+This applies to the following configurable properties: 
+
+- `DIP` switch changes (changing blinds to dimmers and vice-versa), 
+- `D1`/`I1` output/input setting,
+- `not_conected outputs (a software setting, see [#114](https://github.com/johannrichard/homebridge-dingz/pull/114),
+
+Changing these can lead to stale services (e.g. leftover lamps, leftover dimmers or blinds) if the configuration is somehow not tracked properly. Considering this, right now, the best way to deal with these configuration changes is therefore:
+
+- to remove the dingz accessory from the accessory cache, 
+- restart homebridge, which will add the accessory again, with the new configuration
+
+[[images/HB-accessories-cache.jpg|Homebridge UI X accessories cache setting]]
+
+As a *physical* change is probably quite unlikely to happen many times (adding blinds, adding inputs, removing lights etc.), it is safe to say that this approach is probably the most effective way to deal with that.
+
+While there still is some code dealing with different hardware configuration settings, these parts will eventually be removed for good. 
 
 ### Dimmers and Blinds
 dingz supports different output modes, set with a DIP switch. The plugin supports all possible configurations. If you change this configuration of your dingz, then the Accessory must be initialised again to pick-up these settings correctly. If you use the Config UI X (highly recommended) plugin, you can simply remove the cached dingzZ accessories via the 'Homebridge Settings' menu. This will only break the accessories and automations related to the accessories you clear but will leave the remaining accessories intact.
