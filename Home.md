@@ -78,7 +78,8 @@ Changing these can lead to stale services (e.g. leftover lamps, leftover dimmers
 
 As a *physical* change is probably quite unlikely to happen many times (adding blinds, adding inputs, removing lights etc.), it is safe to say that this approach is probably the most effective way to deal with that.
 
-While there still is some code dealing with different hardware configuration settings, these parts will eventually be removed for good. 
+In `v3.0.0`, the plugin introduces a new way of handling configuration changes dynamically, i.e. as soon as they are detected. So far, the code has been in use in different setups and with diverse configuration changes, including DIP, output settings and input/output change. 
+
 ## [∞](#mystrom-devices) 4. myStrom Devices
 
 Currently, the following myStrom Devices are supported by this plugin:
