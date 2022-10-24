@@ -95,6 +95,12 @@ Currently, the following myStrom Devices are supported by this plugin:
 
 Auto-discovery on your local network will run for 10 minutes after you've started HomeBridge. Auto-configuration will check your dingz every so often for changes in Names, Output settings etc. If you add new devices, just restart HomeBridge and they should _magically_ show up in your HomeKit.
 
+Starting from version [3.2.0](https://github.com/johannrichard/homebridge-dingz/releases/tag/v3.2.0), it is possible to define devices that should be ignored during auto-discovery. This can be useful for example when some of your MyStrom devices are included directly via HomeKit. This can for example be the case for V2 of the plugs with a recent firmware version.
+
+You must add each ignored device via it's MAC-Address (without the colon, i.e. as follows: `AABBCCDDEEFF`) which can be found either in the MyStrom App (under Technical Details) or via the MyStrom Device itself when accessing it via the browser:
+
+![dingz-plugin-mac-address](https://user-images.githubusercontent.com/189003/197529911-da7f07b3-dacb-485a-a2ae-547215e36d8a.png)
+
 ## [∞](#usage) 6. Usage
 
 Easy: Install and configure the plugin via [Config UI X](https://www.npmjs.com/package/homebridge-config-ui-x). This is the recommended and supported way as it ensures your config has the correct syntax. 
