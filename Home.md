@@ -97,6 +97,8 @@ Auto-discovery on your local network will run for 10 minutes after you've starte
 
 Starting from version [3.2.0](https://github.com/johannrichard/homebridge-dingz/releases/tag/v3.2.0), it is possible to define devices that should be ignored during auto-discovery. This can be useful for example when some of your MyStrom devices are included directly via HomeKit. This can for example be the case for V2 of the plugs with a recent firmware version.
 
+To facilitate adding devices to the ignore list, auto-discovery will always discover devices and will log discovered devices. Only when the option is enabled will they be added, though.
+
 You must add each ignored device via it's MAC-Address (without the colon, i.e. as follows: `AABBCCDDEEFF`) which can be found either in the MyStrom App (under Technical Details) or via the MyStrom Device itself when accessing it via the browser:
 
 ![dingz-plugin-mac-address](https://user-images.githubusercontent.com/189003/197529911-da7f07b3-dacb-485a-a2ae-547215e36d8a.png)
