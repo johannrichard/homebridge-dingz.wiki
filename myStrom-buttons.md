@@ -1,7 +1,8 @@
 # myStrom Buttons
 
-Besides the [dingz buttons](dingz-buttons), this plugin also supports the [myStrom WiFi Button](https://mystrom.ch/wifi-button/). 
+Besides the [dingz buttons](dingz-buttons), this plugin also supports the [myStrom WiFi Button](https://mystrom.ch/wifi-button/) and [myStrom WiFi Button+](https://mystrom.com/de/wifi-button-plus/).
 
+## How to connect a myStrom Button
 If the button is connected to the WiFi long enough when homebridge starts, the plugin might be able to set the callback URL automatically. The easiest way to force a connection to the WiFi is the following:
 
 1. Open the case of your myStrom button
@@ -9,6 +10,17 @@ If the button is connected to the WiFi long enough when homebridge starts, the p
 3. Close the case of your myStrom button
 
 The button will connect for a while to the WiFi. If you haven't auto-discovery enabled, then you should restart homebridge now. If auto-discovery is enabled and still running (approximately for 10 min after the start of homebridge), the button should eventually be found and the callback URL be set.
+
+## myStrom WiFi Button+
+The plugin supports myStrom WiFi Button+ auto-discovery. In order for this to work, once your button is connected to teh WiFi network of your choice, you have to connect the Button to a charger via the USB-C connector. Once the plugin starts, it will discover the button and add it to HomeKit.
+
+It is worth noting that the Button+ is displayed as a temperature and humidity sensor. To configure it, look for an accessory named "Button+ ABCDEF" (where `ABCDEF` are the last 6 characters of the Button+'s MAC address printed on the back of it) and display the accessory settings. Navigate to the "Accessories" view and you should see three accessories:
+
+![MyStrom Button+ Accessories view](https://user-images.githubusercontent.com/189003/206910817-e1eb243e-254b-43f7-8a07-388b91f77e2c.jpeg)
+
+From there, you can open the button, add it to the Home View or configure actions based on the four buttons' actions. 
+
+## My buttons are not connected  
 
 If this doesn't work, you might have to manually set the callback URL in the myStrom App:
 
