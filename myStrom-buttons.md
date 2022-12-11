@@ -16,7 +16,7 @@ The plugin supports myStrom WiFi Button+ auto-discovery. In order for this to wo
 
 It is worth noting that the Button+ is displayed as a temperature and humidity sensor. To configure it, look for an accessory named "Button+ ABCDEF" (where `ABCDEF` are the last 6 characters of the Button+'s MAC address printed on the back of it) and display the accessory settings. Navigate to the "Accessories" view and you should see three accessories:
 
-![MyStrom Button+ Accessories view](https://user-images.githubusercontent.com/189003/206910817-e1eb243e-254b-43f7-8a07-388b91f77e2c.jpeg)
+![MyStrom Button+ Accessories view](https://user-images.githubusercontent.com/189003/206913207-f700f0ce-3a5e-47b0-8831-ea110f639a99.jpeg)
 
 From there, you can open the button, add it to the Home View or configure actions based on the four buttons' actions. 
 
