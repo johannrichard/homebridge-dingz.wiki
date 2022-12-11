@@ -14,9 +14,10 @@ The button will connect for a while to the WiFi. If you haven't auto-discovery e
 ## myStrom WiFi Button+
 The plugin supports myStrom WiFi Button+ auto-discovery. In order for this to work, once your button is connected to teh WiFi network of your choice, you have to connect the Button to a charger via the USB-C connector. Once the plugin starts, it will discover the button and add it to HomeKit.
 
-It is worth noting that the Button+ is displayed as a temperature and humidity sensor. To configure it, look for an accessory named "Button+ ABCDEF" (where `ABCDEF` are the last 6 characters of the Button+'s MAC address printed on the back of it) and display the accessory settings. Navigate to the "Accessories" view and you should see three accessories:
+It is worth noting that the Button+ is displayed as a temperature and humidity sensor. To configure it, look for an accessory named "Button+ ABCDEF" (where `ABCDEF` are the last 6 characters of the Button+'s MAC address printed on the back of it) and display the accessory settings. Navigate to the "Accessories" view, and you should see three accessories:
 
-![MyStrom Button+ Accessories view](https://user-images.githubusercontent.com/189003/206913207-f700f0ce-3a5e-47b0-8831-ea110f639a99.jpeg)
+![MyStrom Button+ Accessories view](https://user-images.githubusercontent.com/189003/206913301-bcae70d4-b262-4a4a-a61a-b7e73f43431f.jpeg)
+
 
 From there, you can open the button, add it to the Home View or configure actions based on the four buttons' actions. 
 
