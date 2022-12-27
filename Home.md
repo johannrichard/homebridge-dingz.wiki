@@ -89,7 +89,7 @@ Currently, the following myStrom Devices are supported by this plugin:
 - myStrom WiFi Switch Zero (tested, w/ auto-discovery)
 - myStrom WiFi Switch EU (untested, should work with auto-discovery too)
 - myStrom WiFi Lightbulb (tested, w/ auto-discovery)
-- myStrom WiFi Button (tested, [with restriction](myStrom-buttons), and only the simple WiFi Button right now)
+- myStrom WiFi Button and Button+ (tested, [with restriction](myStrom-buttons))
 - myStrom WiFi Motion Sensor (suggested and tested by [@qx54](https://github.com/qx54))
 
 ## [∞](#auto-discovery--auto-configuration) 5. Auto-discovery & Auto-configuration
