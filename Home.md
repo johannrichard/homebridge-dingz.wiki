@@ -86,6 +86,7 @@ Currently, the following myStrom Devices are supported by this plugin:
 
 - myStrom WiFi Switch CH V1 (tested, must be manually added)
 - myStrom WiFi Switch CH V2 (tested, w/ auto-discovery)
+- myStrom WiFi Switch Zero (tested, w/ auto-discovery)
 - myStrom WiFi Switch EU (untested, should work with auto-discovery too)
 - myStrom WiFi Lightbulb (tested, w/ auto-discovery)
 - myStrom WiFi Button (tested, [with restriction](myStrom-buttons), and only the simple WiFi Button right now)
